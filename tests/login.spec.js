@@ -20,7 +20,7 @@ test("login", async ({ page }) => {
     console.log("Login succesfully ");
 });
 
-test.only('Verify the [description] of mobiles', async ({ page }) => {
+test('Verify the [description] of mobiles', async ({ page }) => {
     await page.goto('https://demoblaze.com/');
     console.log("Web page is opened");
     await expect(page.locator('#tbodyid')).toBeVisible();
